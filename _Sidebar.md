@@ -1,16 +1,16 @@
-[[Home]]
+# [[Home]]
 ---
 
-[[Backend]]
+# [[Backend]]
 ---
 
-# [[Kernel modules|Kernel]]
+## [[Kernel modules|Kernel]]
 
 [[Dependency Injection]]
 
 [[Lifecycle]]
 
-[[HOW TO implement the same game in a different engine]]
+# [[HOW TO implement the same game in a different engine]]
 ---
 [[DI bindings]]
 
