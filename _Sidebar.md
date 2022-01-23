@@ -4,7 +4,7 @@
 [[Backend]]
 ---
 
-# Kernel modules
+# [[Kernel modules|Kernel]]
 
 [[Dependency Injection]]
 
