@@ -6,7 +6,7 @@ A method marked with one of the `LifecycleHookAttribute` inheritors will be used
 
 Hook order:
 - Application starts
-- <OnAppStarting> methods are called
-- <OnAppStarted> methods are called
+- `[OnAppStarting]` methods are called
+- `[OnAppStarted]` methods are called
 - ...
 - Application stops
