@@ -1,0 +1,1 @@
+I don't plan on using another engine than Unity AT ALL, but I think that writing a porting guide is a great way of making all the dependencies between the unity-specific part of the application and the rest explicit.
