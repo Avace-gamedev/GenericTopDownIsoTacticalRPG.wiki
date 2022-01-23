@@ -4,12 +4,10 @@
 
 ### Kernel modules
 
-[[Dependency Injection]]
-
+[[Dependency Injection]]\
 [[Lifecycle]]
 
 # [[HOW TO implement the same game in a different engine]]
 
-[[DI bindings]]
-
+[[DI bindings]]\
 [[Lifecycle hooks]]
